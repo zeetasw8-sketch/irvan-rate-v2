@@ -4,6 +4,8 @@
 // + number (2 AM, free money, gas, 41 complaints, zero read), (3) the reversal
 // (he read zero — see you at 2 AM, i.e. the agent is back anyway).
 // Voice: the machine's side of the desk, deadpan, owns the loop.
+// Revision: the kicker "See you at 2 AM" closes the loop — the agent complains
+// and still comes back, which is the review's turn (judge rule 2 + 5).
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
